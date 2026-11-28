@@ -1,7 +1,7 @@
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Thu, 19 Nov 2026 02:29:26 +0000
+Date: Sat, 28 Nov 2026 03:27:47 +0000
 Description: Tweaks by PitroyTech
 Label: PitroyTech
 Origin: PitroyTech
@@ -10,20 +10,20 @@ Version: 1.0
 MD5Sum:
  b42beba8e8bb3909047972a459760cc9            47182 Packages
  026862e7b97642992b29f9e5617c3970             8113 Packages.bz2
- fa0f4ef5afbaa7a534169e854781f74d             7638 Packages.gz
+ 5e62c15a0e9ba35386fada2eeb03a3e5             7638 Packages.gz
  6b86a92bdc3e5e0b5f69b351e05c6451             6772 Packages.xz
 SHA1:
  2b632026d5062bfa16d6f53d2d6de5975000e21f            47182 Packages
  940e54752651fd68dd9fdde20eb6609897e8c753             8113 Packages.bz2
- f015df5d7e09a5c0dc71dc7152216d6013f73acc             7638 Packages.gz
+ 88beafe42c202b90c9ac5707474272df2dd6d474             7638 Packages.gz
  60c210cb877f254e699a34e694285aff22ff7519             6772 Packages.xz
 SHA256:
  aa20490d9d68dc8652d16b018c3615685e22472615388a8fc339a4ab18f24b44            47182 Packages
  ab7f94760795ff03b28c2bc64a1b40d57572fd73a0a1379f3439205040c62484             8113 Packages.bz2
- c2181fae9af72fd24f79cff141a57bbc966d0367ed78caa9d9966b030d02e991             7638 Packages.gz
+ 3df4ecdc045336836dd10f173d4a8ea7ab20ec0ce5907f1eae1d71ea4e16b2b1             7638 Packages.gz
  8cc377ee590a2a7771ad5b8a5974eadb66eb24f9ec6a6c747935cf93023f3c12             6772 Packages.xz
 SHA512:
  d13971ac6fe621cdbdc8b9a13806fde292096e2af705a5fcb3c0140906f9f08859f4b64bcaca556773131e1f4dddff5fa397f1562020916ea30ec42e02ff8c75            47182 Packages
  5f8ad90a0a218892b39f1249dbc332a83663f574ff95946c704a234302f34a407a0053d424379216e872821ded3f092ee000702b069a7df4ad6657a27c7b9d11             8113 Packages.bz2
- 2287eec5ee77463920684cf4b0f958d24a37af91670ab981c1e2e6011a6d47c348c8b64e7b05bdc0e6edf672105569db8ad2ce422d100014d05665c027a7f2b3             7638 Packages.gz
+ c47179063eb4890017fffd2fab8d03d47da16c944d3f4dc6924a503f3a36c97f7281ba1844ec6cad4908eae11edb29001e0fc78fcfc38a7de736690cc91087d6             7638 Packages.gz
  609e07e4a608ddca2628a60d33c0df7012c98e1534726a76e619c01cadba35a65aac03e4e3229420ea2ef1b3cddcab1c06d7c5bb66eb822930ceedc7c8c15430             6772 Packages.xz
