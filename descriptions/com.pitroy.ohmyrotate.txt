@@ -1,15 +1,12 @@
-OhMyRotate - smarter rotation, especially for video.
+OhMyRotate - smarter rotation for apps and video / xoay màn hình thông minh.
 
-Take control of portrait and landscape rotation without constantly opening Control Center. Honestly, I think it's smarter than Apple's approach - and most rotation tweaks I've seen in years. :D
+Control portrait and landscape rotation automatically without opening Control Center:
+- Unlock rotation automatically for selected apps and supported videos.
+- Hold your landscape side steady while watching, then restore Portrait Lock when switching apps or going Home.
 
-- Automatically disable portrait lock for selected apps.
-- Unlock rotation during supported video playback.
-- Even keep videos locked in landscape while you watch.
+Tiếng Việt - Tự động điều khiển xoay màn hình không cần mở Trung tâm điều khiển:
+- Tự mở khóa xoay cho ứng dụng đã chọn và khi xem video, giữ cố định chiều ngang khi xem.
+- Tự trả lại khóa dọc ngay khi chuyển ứng dụng, về Màn hình chính hoặc khóa máy.
 
-Completely free.  
-English and Vietnamese support.  
-For iPhone, with Rootless and RootHide support.
-
-If you run into any issues, please enable logging in the tweak's settings, reproduce the issue, and send me the log.
-
-Buy me a coffee if you enjoy it: https://www.paypal.me/pitroy
+Free for iPhone (iOS 16-18, Rootless & RootHide). Support: pitroytechcode@gmail.com
+Buy me a coffee: https://www.paypal.me/pitroy

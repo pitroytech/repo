@@ -21,7 +21,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Take control of portrait and landscape rotation without constantly opening Control Center. Honestly, I think it's smarter than Apple's approach - and most rotation tweaks I've seen in years. :D\n\n• Automatically disable portrait lock for selected apps.\n\n• Unlock rotation during supported video playback.\n\n• Even keep videos locked in landscape while you watch.\n\nCompletely free.\n\nEnglish and Vietnamese support.\n\nFor iPhone, with Rootless and RootHide support.\n\nIf you run into any issues, please enable logging in the tweak's settings, reproduce the issue, and send me the log.\n\nBuy me a coffee if you enjoy it!",
+          "markdown": "Control portrait and landscape rotation automatically without opening Control Center.\n\n- Unlock rotation automatically for selected apps.\n- Unlock rotation when playing supported videos.\n- Hold your current landscape side steady while watching.\n- Restore your Portrait Lock as soon as you switch apps, go Home, or lock the screen.\n\nFree for iPhone (iOS 16–18, Rootless and RootHide). English and Vietnamese Settings.\n\nSupport: Turn on logging in OhMyRotate Settings, reproduce the issue, and email the log to pitroytechcode@gmail.com.\n\n## Tiếng Việt\n\nTự động điều khiển xoay dọc và ngang mà không cần mở Trung tâm điều khiển.\n\n- Tự mở khóa xoay cho các ứng dụng bạn chọn.\n- Tự mở khóa xoay khi phát video trên các trình phát hỗ trợ.\n- Giữ cố định chiều ngang đang xem để không bị lật ngược khi nằm nghiêng.\n- Tự trả lại khóa dọc ngay khi chuyển ứng dụng, về Màn hình chính hoặc khóa máy.\n\nMiễn phí cho iPhone (iOS 16–18, hỗ trợ cả Rootless và RootHide). Cài đặt có sẵn Tiếng Việt và Tiếng Anh.\n\nHỗ trợ: Bật ghi nhật ký trong cài đặt OhMyRotate, tái hiện lỗi và gửi log về pitroytechcode@gmail.com.",
           "useSpacing": true
         },
         {
@@ -34,7 +34,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.03-beta"
+          "text": "1.04.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -44,7 +44,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Compatibility",
-          "text": "iPhone. Rootless and RootHide."
+          "text": "iPhone, iOS 16–18. Rootless and RootHide."
         },
         {
           "class": "DepictionTableTextView",
@@ -72,6 +72,32 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "OhMyRotate 1.04.1",
+              "fontWeight": "bold",
+              "fontSize": 16
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "2026-11-30",
+              "fontWeight": "semibold",
+              "fontSize": 16,
+              "textColor": "#696969",
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- EN: Fix rotation getting stuck in landscape when switching apps, going Home, or stopping video.\n- EN: Handle only the active foreground app so background playback never affects other apps.\n- EN: Fix Safe Mode crashes when locking the screen or respringing.\n- VI: Sửa triệt để lỗi kẹt khóa xoay ngang khi chuyển ứng dụng, về Màn hình chính hoặc dừng video.\n- VI: Chỉ xử lý ứng dụng đang mở ở tiền cảnh, không để phát nền gây xung đột sang ứng dụng khác.\n- VI: Khắc phục lỗi văng Safe Mode khi khóa màn hình hoặc Respring."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionLayerView",
           "views": [

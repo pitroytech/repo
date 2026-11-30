@@ -483,20 +483,26 @@
       "id": "com.pitroy.ohmyrotate",
       "name": "OhMyRotate",
       "tagline": "Smarter rotation, especially for video",
-      "version": "1.03-beta",
+      "version": "1.04.1",
       "section": "Tweaks",
       "price": "Free",
-      "compatibility": "iPhone. Rootless and RootHide.",
+      "compatibility": "iPhone, iOS 16–18. Rootless and RootHide.",
       "description": [
-        "Take control of portrait and landscape rotation without constantly opening Control Center. Honestly, I think it's smarter than Apple's approach - and most rotation tweaks I've seen in years. :D",
-        "• Automatically disable portrait lock for selected apps.",
-        "• Unlock rotation during supported video playback.",
-        "• Even keep videos locked in landscape while you watch.",
-        "Completely free.",
-        "English and Vietnamese support.",
-        "For iPhone, with Rootless and RootHide support.",
-        "If you run into any issues, please enable logging in the tweak's settings, reproduce the issue, and send me the log.",
-        "Buy me a coffee if you enjoy it!"
+        "Control portrait and landscape rotation automatically without opening Control Center.",
+        "- Unlock rotation automatically for selected apps.",
+        "- Unlock rotation when playing supported videos.",
+        "- Hold your current landscape side steady while watching.",
+        "- Restore your Portrait Lock as soon as you switch apps, go Home, or lock the screen.",
+        "Free for iPhone (iOS 16–18, Rootless and RootHide). English and Vietnamese Settings.",
+        "Support: Turn on logging in OhMyRotate Settings, reproduce the issue, and email the log to pitroytechcode@gmail.com.",
+        "Tiếng Việt:",
+        "Tự động điều khiển xoay dọc và ngang mà không cần mở Trung tâm điều khiển.",
+        "- Tự mở khóa xoay cho các ứng dụng bạn chọn.",
+        "- Tự mở khóa xoay khi phát video trên các trình phát hỗ trợ.",
+        "- Giữ cố định chiều ngang đang xem để không bị lật ngược khi nằm nghiêng.",
+        "- Tự trả lại khóa dọc ngay khi chuyển ứng dụng, về Màn hình chính hoặc khóa máy.",
+        "Miễn phí cho iPhone (iOS 16–18, hỗ trợ cả Rootless và RootHide). Cài đặt có sẵn Tiếng Việt và Tiếng Anh.",
+        "Hỗ trợ: Bật ghi nhật ký trong cài đặt OhMyRotate, tái hiện lỗi và gửi log về pitroytechcode@gmail.com."
       ],
       "icon": "icons/ohmyrotate.png",
       "links": [
@@ -512,6 +518,18 @@
         }
       ],
       "changelog": [
+        {
+          "version": "1.04.1",
+          "date": "2026-11-30",
+          "notes": [
+            "EN: Fix rotation getting stuck in landscape when switching apps, going Home, or stopping video.",
+            "EN: Handle only the active foreground app so background playback never affects other apps.",
+            "EN: Fix Safe Mode crashes when locking the screen or respringing.",
+            "VI: Sửa triệt để lỗi kẹt khóa xoay ngang khi chuyển ứng dụng, về Màn hình chính hoặc dừng video.",
+            "VI: Chỉ xử lý ứng dụng đang mở ở tiền cảnh, không để phát nền gây xung đột sang ứng dụng khác.",
+            "VI: Khắc phục lỗi văng Safe Mode khi khóa màn hình hoặc Respring."
+          ]
+        },
         {
           "version": "1.03-beta",
           "date": "2026-10-02",
