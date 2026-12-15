@@ -1,29 +1,29 @@
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Tue, 15 Dec 2026 07:01:06 +0000
+Date: Tue, 15 Dec 2026 07:04:31 +0000
 Description: Tweaks by PitroyTech
 Label: PitroyTech
 Origin: PitroyTech
 Suite: stable
 Version: 1.0
 MD5Sum:
- 0970de7444a30c5883f4a29a273802a1            54454 Packages
- 7223a12819148a3565f7d9dd76205118             9331 Packages.bz2
- 65c3e79b7077172a05827d8e4f7be065             8942 Packages.gz
- d04e50efc5965c4b78907ef633ee10b1             7836 Packages.xz
+ 0701f988311b92f7dd1d65f7cd805858            54428 Packages
+ 348cabb6fad9d03f9d8eca59183ae74d             9314 Packages.bz2
+ cfabf4507a0d72ba192910f54d248a9b             8929 Packages.gz
+ fcaa357efd3b5f354e064dc09594b564             7824 Packages.xz
 SHA1:
- 39cea6541aaebf606bd41343a3e511ede93fa388            54454 Packages
- b9bcf5ab3115b5952fe1d3ceff0be746757b47d8             9331 Packages.bz2
- 1e14d3fa554560a8a4755dba5d4fba4811681262             8942 Packages.gz
- a9553edd9f82588e05c95641183add3358e69af7             7836 Packages.xz
+ 8dacae0ecea14f068789139a4a589699ca5c0d1f            54428 Packages
+ 1d4e54b4a5cbc4895dd7a8df5b85cd8a4ec5346c             9314 Packages.bz2
+ 6b847e0a9d51d022fc0f4cdc3443d6c68994bc43             8929 Packages.gz
+ 01f607e98e034d12746e47c01e86d6587688b807             7824 Packages.xz
 SHA256:
- 0329b709d1b9832cbfcb724180c75807c56baf3cf7b3a62713232613e0141ad9            54454 Packages
- 5811c3eecb847c590677c108c035a0fcc20c9b7b89079e1a041af9fb655fda8d             9331 Packages.bz2
- 86be1e39186fcabd2b96e8e7626fa6e4c5a7efaa8b375d0ec69f80156b01030c             8942 Packages.gz
- 6340d3aed6743caa7bb525018058cc374af2cb545f915ab09501dcdd7e14208f             7836 Packages.xz
+ f3dd010f1605bffb5163a89603608645e65f3ccc897123c790f3036b1e09c1bd            54428 Packages
+ fd9f168b2dd46b17b9a54c7570e25e18b5b15a98a3891c98b78b490069d1d5a4             9314 Packages.bz2
+ 204e4468738e7acd303d8963b60ca47c1650f120f43e4a7c035b1d8d9e4217a2             8929 Packages.gz
+ 54b3530b9d8c3cb63cba3c68686a528272cc8fb266017f133a079cf91300cad9             7824 Packages.xz
 SHA512:
- b7fdc8435c2ec88420b1647e977475e1412a888b10b4a5f90310d087e923330bffeec970858b87c24a1cee070716b8db37f9188b97a98d449713f318bfe9c28b            54454 Packages
- bf34f1d555be5d496233c5a64d14fe8a51ae79e61e88d6cc44108c66e516d22a6f8df0cf7ad88395330988917a2cbd46e8ee87f02f9b30a5b1169ce44d6fd4cd             9331 Packages.bz2
- dff6626dd70d2d49cfa6fc1b61c48ad426270c8cc8312807f9434e822b9817e94eaf466e6756eff5a37ea6db78a0a82403e74bf1caa14dea8b24e1f7f5db06e0             8942 Packages.gz
- 04bece035a4af5f0a3969824d6b7b8743d8292ac45ee254b5276f4e334184e1c11eb659f3b673753519ffa90a6892ed7c98c11b73349167eae17363d7b5e4328             7836 Packages.xz
+ 55bcd5a0894d7227f32360f0df9825c21178b07af4dbf2eb3e3c1619f317d84ab00712ae566640981ae99aab11a85218da88d094fb2d0010949f1dc31daf8a02            54428 Packages
+ e0334a8d7c865b1f59eae93c731e69faa3d40dda59f38c939b3531bbdbfeeebf319ffe6e2101df5ab449eb38d1f3d96e8af5b93acd80e78004acbb7d0c8b9a5a             9314 Packages.bz2
+ cb70455de58d8e5034aaccd6cd10b640d28cca180c754bc2353cfe76a58fe1fad3568a87fe1d311df7ac35988374402a8ac04884911786c96b26a42e2c896183             8929 Packages.gz
+ e9318156f1df9af587e34627f2fa94c6f923c1ab6ea22b6f284527940b8fe8742054519763f008773b6ef030ea92ebd08a540b5023817cdbefb6bc3a74c3d6f3             7824 Packages.xz
