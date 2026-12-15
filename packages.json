@@ -6,6 +6,29 @@
   },
   "packages": [
     {
+      "id": "com.pitroytech.messengernoinstants",
+      "name": "MessengerNoInstants",
+      "tagline": "Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger.",
+      "version": "1.0.0",
+      "section": "Tweaks",
+      "price": "Free",
+      "compatibility": "iPhone · iOS 15+ · Rootless & RootHide",
+      "description": [
+        "Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger.",
+        "Bật hoặc tắt trong Cài đặt → MessengerNoInstants."
+      ],
+      "icon": "icons/messengernoinstants.png",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15",
+          "notes": [
+            "Ẩn thẻ nổi Instants. Bật/tắt trong Cài đặt."
+          ]
+        }
+      ]
+    },
+    {
       "id": "com.pitroytech.wificrush",
       "name": "WifiCrush",
       "tagline": "Crush on Wi-Fi at its peak. Let go when it's weak.",
