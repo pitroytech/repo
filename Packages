@@ -437,7 +437,27 @@ MD5sum: c41638ec0495e93b44583e999af4bd27
 SHA1: 9cac5cfd7514df48ced3264c0f5d56ca11de8d74
 SHA256: d4ef8342bc08fadee1c566b68644138d0639e2c60d5c32195ebabeb35f194f40
 SHA512: a704308ad53e706c12f4acd410a4ae55f19e727ebf5223c4fb245ed57de85ebcd13eb1409ae3f04564486015ecd901b5731b92f83aa081e885f8f13fb2f81ef2
-Description: Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger. Bật/tắt trong Cài đặt.
+Description: Hide the floating Instants preview in Facebook Messenger.
+ .
+ English:
+ .
+ I made this little tweak during my lunch break and wanted to share it with you.
+ .
+ - Hides the floating Instants preview in Facebook Messenger.
+ - On by default. Turn it on or off in Settings → MessengerNoInstants.
+ - Free for both Rootless and RootHide.
+ .
+ I tested hiding the preview in Messenger 590.0.0.
+ .
+ Tiếng Việt:
+ .
+ Chia sẻ với các bạn một tweak nhỏ mình vừa làm trong giờ nghỉ trưa.
+ .
+ - Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger.
+ - Mặc định bật. Bạn có thể bật hoặc tắt trong Cài đặt → MessengerNoInstants.
+ - Miễn phí, hỗ trợ cả Rootless và RootHide.
+ .
+ Mình đã thử ẩn thẻ nổi trên Messenger 590.0.0.
 Name: MessengerNoInstants
 Author: PitroyTech
 Icon: https://pitroytech.github.io/repo/icons/messengernoinstants.png
@@ -459,7 +479,27 @@ MD5sum: 284e743e25ed212e76b38d590522de6a
 SHA1: 383da483a998b276000264b1c3e09b448bc4f8c8
 SHA256: 4af704eb8ab3ce247b896e911449187d2210a0c79a435be4baa2cd2460888d58
 SHA512: d251ca0c15d8d171f06500ff18d13f009514e06f953e869eab042cf5f12315be254e18f12192ad0a54a7923b0aa4f2b0d808b4fdbb165b3b1e223a93bc3e7318
-Description: Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger. Bật/tắt trong Cài đặt.
+Description: Hide the floating Instants preview in Facebook Messenger.
+ .
+ English:
+ .
+ I made this little tweak during my lunch break and wanted to share it with you.
+ .
+ - Hides the floating Instants preview in Facebook Messenger.
+ - On by default. Turn it on or off in Settings → MessengerNoInstants.
+ - Free for both Rootless and RootHide.
+ .
+ I tested hiding the preview in Messenger 590.0.0.
+ .
+ Tiếng Việt:
+ .
+ Chia sẻ với các bạn một tweak nhỏ mình vừa làm trong giờ nghỉ trưa.
+ .
+ - Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger.
+ - Mặc định bật. Bạn có thể bật hoặc tắt trong Cài đặt → MessengerNoInstants.
+ - Miễn phí, hỗ trợ cả Rootless và RootHide.
+ .
+ Mình đã thử ẩn thẻ nổi trên Messenger 590.0.0.
 Name: MessengerNoInstants
 Author: PitroyTech
 Icon: https://pitroytech.github.io/repo/icons/messengernoinstants.png
