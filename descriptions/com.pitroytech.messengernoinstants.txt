@@ -3,15 +3,15 @@ Hide the floating Instants preview in Facebook Messenger.
 English:
 
 - Hides the floating Instants preview in Facebook Messenger.
-- Enabled by default. Toggle in Settings → MessengerNoInstants.
-- Free. Supports Rootless and RootHide.
+- On by default. Turn it on or off in Settings → MessengerNoInstants.
+- Free for both Rootless and RootHide.
 
-Tested with Messenger 590.0.0.
+Tested in Messenger 590.0.0.
 
 Tiếng Việt:
 
 - Ẩn thẻ nổi Ảnh tức thì (Instants) trên Facebook Messenger.
-- Mặc định bật. Bật/tắt trong Cài đặt → MessengerNoInstants.
-- Miễn phí. Hỗ trợ Rootless và RootHide.
+- Mặc định bật. Bật hoặc tắt trong Cài đặt → MessengerNoInstants.
+- Miễn phí cho cả Rootless và RootHide.
 
-Đã kiểm tra chức năng ẩn thẻ trên Messenger 590.0.0.
+Đã thử nghiệm trên Messenger 590.0.0.
